@@ -1,0 +1,16 @@
+.venv/
+**/__pycache__/
+**/node_modules/
+**/dist/
+.pytest_cache/
+.cache/
+.git/
+.env
+*.db
+*.db-shm
+*.db-wal
+logs/
+data/archive (1)/Dataset/
+data/archive_1_Annotated/
+data/archive1_yolo_annotated_ws/
+artifacts/training_runs/
